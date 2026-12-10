@@ -42,7 +42,7 @@ Options de campagne (mode soumission depuis le frontal Grid'5000) :
   --total-steps N           Nombre total de steps d'entraînement par run (défaut: 1000000)
   --batch-size N            Taille du batch PPO par itération (défaut: 4000)
   --walltime HH:MM          Durée max réservée par job OAR (défaut: "0:45")
-  --oar-args "ARGS"         Arguments OAR supplémentaires (ex: "-p \"cluster='dahu'\"")
+  --oar-args "ARGS"         Arguments OAR supplémentaires (ex: "-p cluster='dahu'")
   --dry-run                 Affiche les commandes oarsub générées sans les exécuter
   -h, --help                Affiche cette aide
 EOF
