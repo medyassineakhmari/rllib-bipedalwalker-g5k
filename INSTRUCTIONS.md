@@ -18,7 +18,7 @@ rllib-bipedalwalker-g5k/
 1. **Clone the repository and create a virtual environment:**
 
    ```bash
-   git clone <YOUR_REPO_URL> rllib-bipedalwalker-g5k
+   git clone https://github.com/medyassineakhmari/rllib-bipedalwalker-g5k.git
    cd rllib-bipedalwalker-g5k
    
    python3 -m venv venv
@@ -48,8 +48,7 @@ python train_ppo.py --num-workers 2 --total-steps 16000 --out results/test_local
 Connect to your desired Grid'5000 site (e.g., `grenoble`) and navigate to the project directory:
 
 ```bash
-ssh <your_login>@access.grid5000.fr
-ssh grenoble
+ssh -J <your_login>@access.grid5000.fr <your_login>@grenoble.grid5000.fr
 cd ~/rllib-bipedalwalker-g5k
 ```
 

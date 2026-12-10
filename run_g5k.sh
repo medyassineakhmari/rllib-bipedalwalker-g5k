@@ -147,6 +147,7 @@ echo "Job OAR ${OAR_JOB_ID:-local} | Nœuds ($NUM_NODES) : ${NODES[*]}"
 echo "Head IP : ${HEAD_IP}:${RAY_PORT} | EnvRunners : ${EXEC_WORKERS} | Steps : ${TOTAL_STEPS}"
 echo "============================================================"
 
+ray get-auth-token --generate >/dev/null 2>&1 || true
 # 1. Démarrer le nœud Head Ray
 ray start --head --node-ip-address="$HEAD_IP" --port="$RAY_PORT" --disable-usage-stats
 
