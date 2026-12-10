@@ -156,6 +156,7 @@ touch ~/.bashrc
 Create the target result directories first so each campaign's CSVs can be archived without overwriting later runs:
 
 ```bash
+rm -rf results
 mkdir -p results/strong_scaling results/network_overhead results/weak_scaling
 ```
 
@@ -185,10 +186,10 @@ mkdir -p results/strong_scaling results/network_overhead results/weak_scaling
 
 ### Step 3: Monitor or Cancel OAR Jobs
 
-Track running jobs and live CSV output in real time:
+Track running jobs real time:
 
 ```bash
-watch -n 5 "oarstat -u $USER && echo '---' && tail -n 10 results/*.csv"
+watch -n 5 "oarstat -u $USER"
 ```
 
 If you need to cancel a running or queued job:
